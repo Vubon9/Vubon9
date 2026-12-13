@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Vuban
+# 👋 Hey, I'm Vubon
 
 ### 💻 Developer | Robotics Enthusiast | Tech Explorer
 
