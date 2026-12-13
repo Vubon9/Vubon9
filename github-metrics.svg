@@ -1,0 +1,1336 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="795" class="large">
+    <defs>
+        <style/>
+    </defs>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}svg.large .largeable{width:474px}svg.large .largeable&gt;.row{width:100%}svg.large .column.largeable,svg.large .largeable-inline-flex,svg.large .row.largeable{display:inline-flex}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field.wrap,.row{flex-wrap:wrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex}.row section{flex:1 1 0}.column,footer{display:flex;flex-direction:column}.column{align-items:center}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}.no-wrap{white-space:nowrap}#metrics-end,.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.habits .facts{margin:0;list-style-type:none;padding-left:37px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;justify-content:flex-end;padding:0 4px}.topics{display:flex;flex-wrap:wrap}.topics img{border-radius:5px;margin:4px}svg.calendar{margin-left:13px;margin-top:4px}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style/>
+    <foreignObject x="0" y="0" width="100%" height="100%">
+        <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
+            <section>
+                <h1 class="field">
+                    <img class="avatar" src="data:image/jpg;base64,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" width="20" height="20" />
+                    <span>Fahim Faisal Pathan</span>
+                </h1>
+                <div class="row">
+                    <section>
+                        <div class="field ">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM8 0a8 8 0 100 16A8 8 0 008 0zm.5 4.75a.75.75 0 00-1.5 0v3.5a.75.75 0 00.471.696l2.5 1a.75.75 0 00.557-1.392L8.5 7.742V4.75z"/>
+                            </svg>
+                            Joined GitHub 1 year ago
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
+                            </svg>
+                            Followed by 1 user
+                        </div>
+                    </section>
+                    <section>
+                        <div class="field calendar">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
+                                <g>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
+                            </svg>
+                            Contributed to 18 repositories
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section class="largeable largeable-inline-flex">
+                <div class="row">
+                    <section>
+                        <h2 class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.5 1.75a.75.75 0 00-1.5 0v12.5c0 .414.336.75.75.75h14.5a.75.75 0 000-1.5H1.5V1.75zm14.28 2.53a.75.75 0 00-1.06-1.06L10 7.94 7.53 5.47a.75.75 0 00-1.06 0L3.22 8.72a.75.75 0 001.06 1.06L7 7.06l2.47 2.47a.75.75 0 001.06 0l5.25-5.25z"/>
+                            </svg>
+                            Activity
+                        </h2>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
+                            </svg>
+                            52 Commits
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M2.5 1.75a.25.25 0 01.25-.25h8.5a.25.25 0 01.25.25v7.736a.75.75 0 101.5 0V1.75A1.75 1.75 0 0011.25 0h-8.5A1.75 1.75 0 001 1.75v11.5c0 .966.784 1.75 1.75 1.75h3.17a.75.75 0 000-1.5H2.75a.25.25 0 01-.25-.25V1.75zM4.75 4a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5zM4 7.75A.75.75 0 014.75 7h2a.75.75 0 010 1.5h-2A.75.75 0 014 7.75zm11.774 3.537a.75.75 0 00-1.048-1.074L10.7 14.145 9.281 12.72a.75.75 0 00-1.062 1.058l1.943 1.95a.75.75 0 001.055.008l4.557-4.45z"/>
+                            </svg>
+                            0 Pull requests reviewed
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
+                            </svg>
+                            0 Pull requests opened
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
+                                <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
+                            </svg>
+                            0 Issues opened
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
+                            </svg>
+                            0 issue comments
+                        </div>
+                    </section>
+                    <section>
+                        <h2 class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.326 1.973a1.2 1.2 0 011.49-.832c.387.112.977.307 1.575.602.586.291 1.243.71 1.7 1.296.022.027.042.056.061.084A13.22 13.22 0 018 3c.67 0 1.289.037 1.861.108l.051-.07c.457-.586 1.114-1.004 1.7-1.295a9.654 9.654 0 011.576-.602 1.2 1.2 0 011.49.832c.14.493.356 1.347.479 2.29.079.604.123 1.28.07 1.936.541.977.773 2.11.773 3.301C16 13 14.5 15 8 15s-8-2-8-5.5c0-1.034.238-2.128.795-3.117-.08-.712-.034-1.46.052-2.12.122-.943.34-1.797.479-2.29zM8 13.065c6 0 6.5-2 6-4.27C13.363 5.905 11.25 5 8 5s-5.363.904-6 3.796c-.5 2.27 0 4.27 6 4.27z"/>
+                                <path d="M4 8a1 1 0 012 0v1a1 1 0 01-2 0V8zm2.078 2.492c-.083-.264.146-.492.422-.492h3c.276 0 .505.228.422.492C9.67 11.304 8.834 12 8 12c-.834 0-1.669-.696-1.922-1.508zM10 8a1 1 0 112 0v1a1 1 0 11-2 0V8z"/>
+                            </svg>
+                            Community stats
+                        </h2>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.5 14.25c0 .138.112.25.25.25H4v-1.25a.75.75 0 01.75-.75h2.5a.75.75 0 01.75.75v1.25h2.25a.25.25 0 00.25-.25V1.75a.25.25 0 00-.25-.25h-8.5a.25.25 0 00-.25.25v12.5zM1.75 16A1.75 1.75 0 010 14.25V1.75C0 .784.784 0 1.75 0h8.5C11.216 0 12 .784 12 1.75v12.5c0 .085-.006.168-.018.25h2.268a.25.25 0 00.25-.25V8.285a.25.25 0 00-.111-.208l-1.055-.703a.75.75 0 11.832-1.248l1.055.703c.487.325.779.871.779 1.456v5.965A1.75 1.75 0 0114.25 16h-3.5a.75.75 0 01-.197-.026c-.099.017-.2.026-.303.026h-3a.75.75 0 01-.75-.75V14h-1v1.25a.75.75 0 01-.75.75h-3zM3 3.75A.75.75 0 013.75 3h.5a.75.75 0 010 1.5h-.5A.75.75 0 013 3.75zM3.75 6a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5zM3 9.75A.75.75 0 013.75 9h.5a.75.75 0 010 1.5h-.5A.75.75 0 013 9.75zM7.75 9a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5zM7 6.75A.75.75 0 017.75 6h.5a.75.75 0 010 1.5h-.5A.75.75 0 017 6.75zM7.75 3a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5z"/>
+                            </svg>
+                            Member of 0 organizations
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
+                            </svg>
+                            Following 1 user
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.565 20.565 0 008 13.393a20.561 20.561 0 003.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.75.75 0 01-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5zM8 14.25l-.345.666-.002-.001-.006-.003-.018-.01a7.643 7.643 0 01-.31-.17 22.075 22.075 0 01-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.08 22.08 0 01-3.744 2.584l-.018.01-.006.003h-.002L8 14.25zm0 0l.345.666a.752.752 0 01-.69 0L8 14.25z"/>
+                            </svg>
+                            Sponsoring 0 repositories
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
+                            </svg>
+                            Starred 0 repositories
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.679 7.932c.412-.621 1.242-1.75 2.366-2.717C5.175 4.242 6.527 3.5 8 3.5c1.473 0 2.824.742 3.955 1.715 1.124.967 1.954 2.096 2.366 2.717a.119.119 0 010 .136c-.412.621-1.242 1.75-2.366 2.717C10.825 11.758 9.473 12.5 8 12.5c-1.473 0-2.824-.742-3.955-1.715C2.92 9.818 2.09 8.69 1.679 8.068a.119.119 0 010-.136zM8 2c-1.981 0-3.67.992-4.933 2.078C1.797 5.169.88 6.423.43 7.1a1.619 1.619 0 000 1.798c.45.678 1.367 1.932 2.637 3.024C4.329 13.008 6.019 14 8 14c1.981 0 3.67-.992 4.933-2.078 1.27-1.091 2.187-2.345 2.637-3.023a1.619 1.619 0 000-1.798c-.45-.678-1.367-1.932-2.637-3.023C11.671 2.992 9.981 2 8 2zm0 8a2 2 0 100-4 2 2 0 000 4z"/>
+                            </svg>
+                            Watching 0 repositories
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section class="largeable largeable-inline-flex">
+                <div class="row">
+                    <section>
+                        <h2 class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
+                            </svg>
+                            18 Repositories
+                        </h2>
+                        <div class="row">
+                            <section>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M8.75.75a.75.75 0 00-1.5 0V2h-.984c-.305 0-.604.08-.869.23l-1.288.737A.25.25 0 013.984 3H1.75a.75.75 0 000 1.5h.428L.066 9.192a.75.75 0 00.154.838l.53-.53-.53.53v.001l.002.002.002.002.006.006.016.015.045.04a3.514 3.514 0 00.686.45A4.492 4.492 0 003 11c.88 0 1.556-.22 2.023-.454a3.515 3.515 0 00.686-.45l.045-.04.016-.015.006-.006.002-.002.001-.002L5.25 9.5l.53.53a.75.75 0 00.154-.838L3.822 4.5h.162c.305 0 .604-.08.869-.23l1.289-.737a.25.25 0 01.124-.033h.984V13h-2.5a.75.75 0 000 1.5h6.5a.75.75 0 000-1.5h-2.5V3.5h.984a.25.25 0 01.124.033l1.29.736c.264.152.563.231.868.231h.162l-2.112 4.692a.75.75 0 00.154.838l.53-.53-.53.53v.001l.002.002.002.002.006.006.016.015.045.04a3.517 3.517 0 00.686.45A4.492 4.492 0 0013 11c.88 0 1.556-.22 2.023-.454a3.512 3.512 0 00.686-.45l.045-.04.01-.01.006-.005.006-.006.002-.002.001-.002-.529-.531.53.53a.75.75 0 00.154-.838L13.823 4.5h.427a.75.75 0 000-1.5h-2.234a.25.25 0 01-.124-.033l-1.29-.736A1.75 1.75 0 009.735 2H8.75V.75zM1.695 9.227c.285.135.718.273 1.305.273s1.02-.138 1.305-.273L3 6.327l-1.305 2.9zm10 0c.285.135.718.273 1.305.273s1.02-.138 1.305-.273L13 6.327l-1.305 2.9z"/>
+                                    </svg>
+                                    No license preference
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z"/>
+                                    </svg>
+                                    0 Releases
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M8.878.392a1.75 1.75 0 00-1.756 0l-5.25 3.045A1.75 1.75 0 001 4.951v6.098c0 .624.332 1.2.872 1.514l5.25 3.045a1.75 1.75 0 001.756 0l5.25-3.045c.54-.313.872-.89.872-1.514V4.951c0-.624-.332-1.2-.872-1.514L8.878.392zM7.875 1.69a.25.25 0 01.25 0l4.63 2.685L8 7.133 3.245 4.375l4.63-2.685zM2.5 5.677v5.372c0 .09.047.171.125.216l4.625 2.683V8.432L2.5 5.677zm6.25 8.271l4.625-2.683a.25.25 0 00.125-.216V5.677L8.75 8.432v5.516z"/>
+                                    </svg>
+                                    0 Packages
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591v-9zM2.5 8V5.724c.241.15.503.286.779.407C4.525 6.68 6.195 7 8 7c1.805 0 3.475-.32 4.722-.869.275-.121.537-.257.778-.407V8c0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 9.705 9.646 10 8 10c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707C2.558 8.318 2.5 8.133 2.5 8zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.236 6.236 0 01-.779-.406z"/>
+                                    </svg>
+                                    58.9 MB used
+                                </div>
+                            </section>
+                            <section>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.565 20.565 0 008 13.393a20.561 20.561 0 003.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.75.75 0 01-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5zM8 14.25l-.345.666-.002-.001-.006-.003-.018-.01a7.643 7.643 0 01-.31-.17 22.075 22.075 0 01-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.08 22.08 0 01-3.744 2.584l-.018.01-.006.003h-.002L8 14.25zm0 0l.345.666a.752.752 0 01-.69 0L8 14.25z"/>
+                                    </svg>
+                                    0 Sponsors
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
+                                    </svg>
+                                    0 Stargazers
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M5 3.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm0 2.122a2.25 2.25 0 10-1.5 0v.878A2.25 2.25 0 005.75 8.5h1.5v2.128a2.251 2.251 0 101.5 0V8.5h1.5a2.25 2.25 0 002.25-2.25v-.878a2.25 2.25 0 10-1.5 0v.878a.75.75 0 01-.75.75h-4.5A.75.75 0 015 6.25v-.878zm3.75 7.378a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm3-8.75a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
+                                    </svg>
+                                    1 Forker
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M1.679 7.932c.412-.621 1.242-1.75 2.366-2.717C5.175 4.242 6.527 3.5 8 3.5c1.473 0 2.824.742 3.955 1.715 1.124.967 1.954 2.096 2.366 2.717a.119.119 0 010 .136c-.412.621-1.242 1.75-2.366 2.717C10.825 11.758 9.473 12.5 8 12.5c-1.473 0-2.824-.742-3.955-1.715C2.92 9.818 2.09 8.69 1.679 8.068a.119.119 0 010-.136zM8 2c-1.981 0-3.67.992-4.933 2.078C1.797 5.169.88 6.423.43 7.1a1.619 1.619 0 000 1.798c.45.678 1.367 1.932 2.637 3.024C4.329 13.008 6.019 14 8 14c1.981 0 3.67-.992 4.933-2.078 1.27-1.091 2.187-2.345 2.637-3.023a1.619 1.619 0 000-1.798c-.45-.678-1.367-1.932-2.637-3.023C11.671 2.992 9.981 2 8 2zm0 8a2 2 0 100-4 2 2 0 000 4z"/>
+                                    </svg>
+                                    0 Watchers
+                                </div>
+                            </section>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section>
+                <h2 class="field">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                        <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
+                    </svg>
+                    7 Languages
+                </h2>
+            </section>
+            <section class="column">
+                <h3 class="field">Most used languages</h3>
+                <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="920" height="8">
+                    <mask id="languages-bar">
+                        <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
+                    </mask>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="492.64188501125705" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="492.64188501125705" y="0" width="236.89045861914968" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="729.5323436304068" y="0" width="93.25283269418496" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="822.7851763245917" y="0" width="68.92700798199934" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="891.7121843065911" y="0" width="24.947574902876234" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="916.6597592094672" y="0" width="3.0881471459642755" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="919.7479063554315" y="0" width="0.2520936445685123" height="8" fill="#384d54"/>
+                </svg>
+                <div class="field center horizontal-wrap fill-width">
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        JavaScript
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        HTML
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#f34b7d" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        C++
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#663399" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        CSS
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Python
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        TypeScript
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#384d54" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Dockerfile
+                    </div>
+                </div>
+            </section>
+            <section class="habits">
+                <h2 class="field wrap">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                        <path fill-rule="evenodd" d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 01-1.484.211c-.04-.282-.163-.547-.37-.847a8.695 8.695 0 00-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.75.75 0 01-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75zM6 15.25a.75.75 0 01.75-.75h2.5a.75.75 0 010 1.5h-2.5a.75.75 0 01-.75-.75zM5.75 12a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5z"/>
+                    </svg>
+                    Recent coding habits
+                </h2>
+                <div class="row">
+                    <ul class="facts">
+                    </ul>
+                </div>
+            </section>
+            <section class="habits">
+                <div class="row largeable">
+                </div>
+            </section>
+            <section>
+                <h2 class="field">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                        <path fill-rule="evenodd" d="M14.184 1.143a1.75 1.75 0 00-2.502-.57L.912 7.916a1.75 1.75 0 00-.53 2.32l.447.775a1.75 1.75 0 002.275.702l11.745-5.656a1.75 1.75 0 00.757-2.451l-1.422-2.464zm-1.657.669a.25.25 0 01.358.081l1.422 2.464a.25.25 0 01-.108.35l-2.016.97-1.505-2.605 1.85-1.26zM9.436 3.92l1.391 2.41-5.42 2.61-.942-1.63 4.97-3.39zM3.222 8.157l-1.466 1a.25.25 0 00-.075.33l.447.775a.25.25 0 00.325.1l1.598-.769-.83-1.436zm6.253 2.306a.75.75 0 00-.944-.252l-1.809.87a.75.75 0 00-.293.253L4.38 14.326a.75.75 0 101.238.848l1.881-2.75v2.826a.75.75 0 001.5 0v-2.826l1.881 2.75a.75.75 0 001.238-.848l-2.644-3.863z"/>
+                    </svg>
+                    Starred topics
+                </h2>
+                <div class="row">
+                    <section>
+                        <div class="topics fill-width">
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section>
+                <h2 class="field">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                        <path fill-rule="evenodd" d="M4.75 0a.75.75 0 01.75.75V2h5V.75a.75.75 0 011.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 014.75 0zm0 3.5h8.5a.25.25 0 01.25.25V6h-11V3.75a.25.25 0 01.25-.25h2zm-2.25 4v6.75c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V7.5h-11z"/>
+                    </svg>
+                    Contributions calendar
+                </h2>
+                <div class="row">
+                    <section>
+                    </section>
+                    <section>
+                        <h3 class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M7.75 14A1.75 1.75 0 016 12.25v-8.5C6 2.784 6.784 2 7.75 2h6.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0114.25 14h-6.5zm-.25-1.75c0 .138.112.25.25.25h6.5a.25.25 0 00.25-.25v-8.5a.25.25 0 00-.25-.25h-6.5a.25.25 0 00-.25.25v8.5zM4.9 3.508a.75.75 0 01-.274 1.025.25.25 0 00-.126.217v6.5a.25.25 0 00.126.217.75.75 0 01-.752 1.298A1.75 1.75 0 013 11.25v-6.5c0-.649.353-1.214.874-1.516a.75.75 0 011.025.274zM1.625 5.533a.75.75 0 10-.752-1.299A1.75 1.75 0 000 5.75v4.5c0 .649.353 1.214.874 1.515a.75.75 0 10.752-1.298.25.25 0 01-.126-.217v-4.5a.25.25 0 01.126-.217z"/>
+                            </svg>
+                            Commits streaks
+                        </h3>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path d="M8.5.75a.75.75 0 00-1.5 0v5.19L4.391 3.33a.75.75 0 10-1.06 1.061L5.939 7H.75a.75.75 0 000 1.5h5.19l-2.61 2.609a.75.75 0 101.061 1.06L7 9.561v5.189a.75.75 0 001.5 0V9.56l2.609 2.61a.75.75 0 101.06-1.061L9.561 8.5h5.189a.75.75 0 000-1.5H9.56l2.61-2.609a.75.75 0 00-1.061-1.06L8.5 5.939V.75z"/>
+                            </svg>
+                            Best streak 2 days
+                        </div>
+                        <h3 class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
+                            </svg>
+                            Commits per day
+                        </h3>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path d="M7.823 1.677L4.927 4.573A.25.25 0 005.104 5H7.25v3.236a.75.75 0 101.5 0V5h2.146a.25.25 0 00.177-.427L8.177 1.677a.25.25 0 00-.354 0zM13.75 11a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5zm-3.75.75a.75.75 0 01.75-.75h.5a.75.75 0 010 1.5h-.5a.75.75 0 01-.75-.75zM7.75 11a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5zM4 11.75a.75.75 0 01.75-.75h.5a.75.75 0 010 1.5h-.5a.75.75 0 01-.75-.75zM1.75 11a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5z"/>
+                            </svg>
+                            Highest in a day at 7
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
+                            </svg>
+                            Average per day at ~0.19
+                        </div>
+                    </section>
+                </div>
+                <svg version="1.1" xmlns="http://www.w3.org/2000/svg" style="margin-top: -130px;" viewBox="0,0 480,170">
+                    <filter id="brightness1">
+                        <feComponentTransfer>
+                            <feFuncR type="linear" slope="0.6"/>
+                            <feFuncG type="linear" slope="0.6"/>
+                            <feFuncB type="linear" slope="0.6"/>
+                        </feComponentTransfer>
+                    </filter>
+                    <filter id="brightness2">
+                        <feComponentTransfer>
+                            <feFuncR type="linear" slope="0.19999999999999996"/>
+                            <feFuncG type="linear" slope="0.19999999999999996"/>
+                            <feFuncB type="linear" slope="0.19999999999999996"/>
+                        </feComponentTransfer>
+                    </filter>
+                    <g transform="scale(4) translate(12, 0)">
+                        <g transform="translate(0, 0)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 2)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,8 0,7 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,7 1.7,8 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 9.142857142857142)">
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 9.285714285714285)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.7142857142857144 0,2.7142857142857144 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7142857142857144 1.7,3.7142857142857144 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(1.7, 1)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 5.285714285714286)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.7142857142857144 0,2.7142857142857144 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7142857142857144 1.7,3.7142857142857144 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 8.142857142857142)">
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(3.4, 2)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 7.142857142857143)">
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(5.1, 3)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 4.428571428571429)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.571428571428571 0,3.571428571428571 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.571428571428571 1.7,4.571428571428571 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 10.142857142857142)">
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 11.142857142857142)">
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(6.8, 4)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(8.5, 5)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(10.2, 6)">
+                            <g transform="translate(0, 5.142857142857143)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 7.142857142857143)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(11.9, 7)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 7.285714285714286)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.7142857142857144 0,2.7142857142857144 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7142857142857144 1.7,3.7142857142857144 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(13.6, 8)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 2.7142857142857144)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,6.285714285714286 0,5.285714285714286 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,5.285714285714286 1.7,6.285714285714286 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(15.299999999999999, 9)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(17, 10)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 6.142857142857143)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(18.7, 11)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(20.4, 12)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(22.099999999999998, 13)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 9.142857142857142)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(23.8, 14)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(25.5, 15)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(27.2, 16)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(28.9, 17)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(30.599999999999998, 18)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 7.142857142857143)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.857142857142857 0,1.8571428571428572 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8571428571428572 1.7,2.857142857142857 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(32.3, 19)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(34, 20)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(35.699999999999996, 21)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 6.285714285714286)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.7142857142857144 0,2.7142857142857144 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7142857142857144 1.7,3.7142857142857144 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(37.4, 22)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(39.1, 23)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(40.8, 24)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(42.5, 25)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 8.285714285714285)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.7142857142857144 0,2.7142857142857144 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7142857142857144 1.7,3.7142857142857144 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                    </g>
+                </svg>
+            </section>
+            <footer>
+                <span>These metrics do not include all private contributions</span>
+                <span>Last updated 14 Dec 2026, 00:56:14 (timezone Asia/Dhaka) with lowlighter/metrics@3.34.0-beta</span>
+            </footer>
+        </div>
+        <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
+    </foreignObject>
+</svg>
