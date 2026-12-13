@@ -75,13 +75,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vubon9&bg_color=0d1117&color=00ff99&line=00d9ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
-</p>
-
----
 
 ## 🌟 Featured Projects
 
